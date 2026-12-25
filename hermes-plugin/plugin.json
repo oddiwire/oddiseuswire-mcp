@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "oddiseuswire-esports-odds",
+  "version": "1.0.0",
+  "description": "Esports odds API for Hermes Agent: live and prematch odds for CS2, League of Legends, Dota 2 and Valorant, with no-vig probabilities, through OddiseusWire's hosted MCP server. Read-only odds tools. Works without a key.",
+  "author": {
+    "name": "OddiseusWire",
+    "email": "support@oddiwire.com",
+    "url": "https://oddiwire.com"
+  },
+  "homepage": "https://oddiwire.com/esports-api.html",
+  "repository": "https://github.com/oddiwire/oddiseuswire-mcp",
+  "license": "MIT",
+  "keywords": [
+    "esports-odds",
+    "esports-odds-api",
+    "cs2-odds",
+    "league-of-legends-odds",
+    "dota-2-odds",
+    "valorant-odds",
+    "live-odds",
+    "no-vig",
+    "mcp",
+    "oddiseuswire"
+  ]
+}
